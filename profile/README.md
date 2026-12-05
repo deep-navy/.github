@@ -14,7 +14,7 @@ deep.navy gives your agent access to up-to-date news, geospatial data, weather, 
 | --- | --- |
 | What is being reported? | News search and available article content |
 | Where is it happening, and what conditions matter? | Place resolution, geospatial records and supported US weather |
-| Which organizations are involved? | Company identity, SEC filings and reported facts |
+| Which organizations are involved? | Company identity, SEC filings, insider trades and reported facts |
 | What wider context could change the interpretation? | Energy observations, futures positioning and economic indicators |
 
 Use the sources your question needs alongside your existing tools. Your agent establishes the relationships, weighs the evidence and writes the assessment. The examples preserve source dates and distinguish supported findings from open questions.
